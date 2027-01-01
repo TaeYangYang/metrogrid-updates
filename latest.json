@@ -1,6 +1,6 @@
 {
-  "version": "0.1.8",
-  "file": "bundles/web-0.1.8.zip",
-  "sha256": "7b8865e5927e7f424c9b4d531fdf3f36a843df0174d4509ac3f2ddd9d223c39f",
+  "version": "0.1.9",
+  "file": "bundles/web-0.1.9.zip",
+  "sha256": "cc02d002745ca65bd3fcf922cd3e9fad245ddcb418bf961eb47aa1ee7e0ac8b0",
   "minBuild": 7
 }
